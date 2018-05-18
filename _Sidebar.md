@@ -12,7 +12,7 @@
 <br>
 <a href="https://github.com/Sh4Fa/AdminSysEtResaux/wiki/02.2-Mission-1:-Web-%7C-DNS">02.2 Mission 1: Web | DNS</a>
 <a href="https://github.com/Sh4Fa/AdminSysEtResaux/wiki/02.2.1-Miss.1---Rapport-client">02.2.1 Miss.1 - Rapport client</a>
-<a href="https://github.com/zarrlock/adminReseaux/wiki/02.2.2-Miss.1---Rapport-tech">02.2.2 Miss.1 - Rapport tech</a>
+<a href="https://github.com/Sh4Fa/AdminSysEtResaux/wiki/02.2.2-Miss.1---Rapport-tech">02.2.2 Miss.1 - Rapport tech</a>
 <a href="https://github.com/zarrlock/adminReseaux/wiki/02.2.3-Miss.1---Config-Web">02.2.3 Miss.1 - Config Web</a>
 <a href="https://github.com/zarrlock/adminReseaux/wiki/02.2.4-Miss.1---Config-DNS">02.2.4 Miss.1 - Config DNS</a>
 <br>
