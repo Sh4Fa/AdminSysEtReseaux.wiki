@@ -7,7 +7,7 @@
 <li><strong>02 Missions</strong>
 <br>
 <a href="https://github.com/Sh4Fa/AdminSysEtResaux/wiki/02.1-Mission-0:-Intro-%C3%A0-VPS,-Docker-et-ssh">02.1 Mission 0: VPS-Docker-ssh</a>
-<br><a href="https://github.com/zarrlock/adminReseaux/wiki/02.1.1-Miss.-0:-Config-ssh">02.1.1 Miss. 0 - Config ssh</a>
+<br><a href="https://github.com/Sh4Fa/AdminSysEtResaux/wiki/02.1.1-Miss.-0:-Config-ssh">02.1.1 Miss. 0 - Config ssh</a>
 <br>
 <br>
 <a href="https://github.com/zarrlock/adminReseaux/wiki/02.2-Mission-1:-Web-%7C-DNS">02.2 Mission 1: Web | DNS</a>
