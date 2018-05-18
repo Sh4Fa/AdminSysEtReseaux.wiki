@@ -1,3 +1,3 @@
-[Accueil](https://github.com/Sh4Fa/AdminSysEtReseaux/wiki/01-Accueil) | [Mentions légales](https://github.com/Sh4Fa/AdminSysEtReseaux/wiki/04.1-Mentions-l%C3%A9gales-et-CGU) | [CGU](https://github.com/Sh4Fa/AdminSysEtReseaux/wiki/04.1-Mentions-l%C3%A9gales-et-CGU) | Newsletter | Contacts | [A Propos](https://github.com/zarrlock/adminReseaux/wiki/04.2-Mercis-%7C-A-propos)
+[Accueil](https://github.com/Sh4Fa/AdminSysEtReseaux/wiki/01-Accueil) | [Mentions légales](https://github.com/Sh4Fa/AdminSysEtReseaux/wiki/04.1-Mentions-l%C3%A9gales-et-CGU) | [CGU](https://github.com/Sh4Fa/AdminSysEtReseaux/wiki/04.1-Mentions-l%C3%A9gales-et-CGU) | Newsletter | Contacts | [A Propos](https://github.com/Sh4Fa/AdminSysEtReseaux/wiki/04.2-Mercis-%7C-A-propos)
 <br> © Ephec 2017 - 2018 | Administration système et réseaux II (2e) | Groupe 6 (S.Francois)
 <br>Projet de déploiement d'une infrastructure réseau d'une entreprise fictive <strong>"Woody Toys (WT)"</strong>  |  <em>Wiki v1.7</em>
