@@ -18,7 +18,7 @@
 <br>
 <br><a href="https://github.com/Sh4Fa/AdminSysEtResaux/wiki/02.3-Mission-2:-Mail">02.3 Mission 2: Mail</a>
 <br><a href="https://github.com/Sh4Fa/AdminSysEtResaux/wiki/02.3.1-Miss.2---Rapport-client">02.3.1 Miss.2 - Rapport client</a>
-<a href="https://github.com/zarrlock/adminReseaux/wiki/02.3.2-Miss.2---Rapport-tech">02.3.2 Miss.2 - Rapport tech</a>
+<a href="https://github.com/Sh4Fa/AdminSysEtResaux/wiki/02.3.2-Miss.2---Rapport-tech">02.3.2 Miss.2 - Rapport tech</a>
 <a href="https://github.com/zarrlock/adminReseaux/wiki/02.3.3-Miss.2---Config-Mail">02.3.3 Miss.2 - Config Mail</a>
 <br>
 <br>
